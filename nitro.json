@@ -1,0 +1,23 @@
+{
+  "cxxNamespace": ["llm"],
+  "ios": {
+    "iosModuleName": "Llm"
+  },
+  "android": {
+    "androidNamespace": ["llm"],
+    "androidCxxLibName": "llm"
+  },
+  "autolinking": {
+    "Llm": {
+      "ios": {
+        "language": "swift",
+        "implementationClassName": "Llm"
+      },
+      "android": {
+        "language": "kotlin",
+        "implementationClassName": "Llm"
+      }
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}
